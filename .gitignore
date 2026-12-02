@@ -3,6 +3,10 @@ backend/target/
 backend/.idea/
 backend/*.iml
 backend/src/main/resources/application.properties
+backend/uploads/
+
+# VS Code
+.vscode/
 
 # Frontend
 frontend/node_modules/

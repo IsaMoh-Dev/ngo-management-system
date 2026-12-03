@@ -36,7 +36,9 @@ public class Course {
     @Column(nullable = false)
     private LocalDateTime createdAt;
 
+    @Builder.Default
     private boolean published = false;
+
 
     @OneToMany(mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<CourseFile> files;
